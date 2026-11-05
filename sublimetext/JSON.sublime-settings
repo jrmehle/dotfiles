@@ -1,13 +1,13 @@
 {
 	"extensions":
 	[
-		".babelrc",
-		".stylelintrc",
-		".eslintrc",
-		".jshintrc",
-		".jscsrc",
 		"geojson",
+		".jshintrc",
 		".csslintrc",
 		".bowerrc",
+		".stylelintrc",
+		".eslintrc",
+		".jscsrc",
+		".babelrc",
 	],
 }

@@ -1,13 +1,13 @@
 {
 	"extensions":
 	[
-		"simplecov",
-		"rake",
-		"thor",
 		"jbuilder",
-		"rabl",
-		"podspec",
 		"rb",
+		"rake",
+		"podspec",
+		"simplecov",
 		"Vagrantfile",
+		"rabl",
+		"thor",
 	],
 }

@@ -51,3 +51,8 @@ link "$DOTFILES/ghostty/themes"        "$HOME/.config/ghostty/themes"
 # Claude Code status line
 link "$DOTFILES/claude/statusline-command.sh" "$HOME/.claude/statusline-command.sh"
 link "$DOTFILES/claude/herdr-statusline.sh"   "$HOME/.claude/herdr-statusline.sh"
+
+# Herdr: link each file, since herdr writes its own files into these folders
+find "$DOTFILES/herdr-app" -type f ! -name .DS_Store | while read -r src; do
+  link "$src" "$HOME/.config/herdr-app/${src#"$DOTFILES/herdr-app/"}"
+done

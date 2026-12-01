@@ -70,12 +70,8 @@ shell-integration-features = cursor,sudo,title
 # prevent title query attacks
 title-report = false
 
-# programming ligatures
-font-feature = +liga # transforms => != etc into single glyphs
-font-feature = +calt # contextual alternatives
-
 theme = IdleFingers
-font-family = Fira Code Medium
+font-family = Fira Mono Medium
 auto-update = check
 auto-update-channel = stable
 macos-titlebar-proxy-icon = hidden

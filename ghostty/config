@@ -80,4 +80,5 @@ auto-update = check
 auto-update-channel = stable
 macos-titlebar-proxy-icon = hidden
 macos-titlebar-style = tabs
+macos-option-as-alt = true
 gtk-single-instance = desktop

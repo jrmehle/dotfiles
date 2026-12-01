@@ -42,3 +42,7 @@ case "$(uname -s)" in
     link "$DOTFILES/ghostty/config"      "$HOME/.config/ghostty/config"
     ;;
 esac
+
+# Claude Code status line
+link "$DOTFILES/claude/statusline-command.sh" "$HOME/.claude/statusline-command.sh"
+link "$DOTFILES/claude/herdr-statusline.sh"   "$HOME/.claude/herdr-statusline.sh"

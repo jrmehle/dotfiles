@@ -11,15 +11,15 @@ link() {
 
   if [ -L "$dst" ]; then
     # Already a symlink, just re-point it
-    ln -sf "$src" "$dst"
+    ln -sfn "$src" "$dst"
   elif [ -f "$dst" ] || [ -d "$dst" ]; then
     # Real file exists — back it up before overwriting
     echo "Backing up $dst → $dst.bak"
     mv "$dst" "$dst.bak"
-    ln -sf "$src" "$dst"
+    ln -sfn "$src" "$dst"
   else
     # Nothing there, just link
-    ln -sf "$src" "$dst"
+    ln -sfn "$src" "$dst"
   fi
 }
 
@@ -37,11 +37,16 @@ case "$(uname -s)" in
   Darwin)
     link "$DOTFILES/ghostty/config" \
       "$HOME/Library/Application Support/com.mitchellh.ghostty/config"
+    link "$DOTFILES/sublimetext" \
+      "$HOME/Library/Application Support/Sublime Text/Packages/User"
     ;;
   Linux)
     link "$DOTFILES/ghostty/config"      "$HOME/.config/ghostty/config"
     ;;
 esac
+
+# Ghostty themes (Ghostty looks here on every OS)
+link "$DOTFILES/ghostty/themes"        "$HOME/.config/ghostty/themes"
 
 # Claude Code status line
 link "$DOTFILES/claude/statusline-command.sh" "$HOME/.claude/statusline-command.sh"
